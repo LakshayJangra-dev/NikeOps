@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nikeops": {
+      "url": "https://YOUR-MCP-SERVICE.onrender.com/mcp",
+      "transport": "streamable-http",
+      "headers": {
+        "Authorization": "Bearer YOUR_MCP_BEARER_TOKEN"
+      }
+    }
+  }
+}
